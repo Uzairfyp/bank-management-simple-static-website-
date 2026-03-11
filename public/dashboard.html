@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uzair Bank Limited - Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">Uzair Bank Limited</div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="checkBalance()">Balance</a></li>
+    <li><a href="#" onclick="deposit()">Deposit</a></li>
+    <li><a href="#" onclick="withdraw()">Withdraw</a></li>
+    <li><a href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</nav>
+
+<!-- Main container -->
+<div class="container dashboard-container">
+  
+  <!-- Left: Manager / Staff info -->
+  <div class="left-panel">
+    <div class="info-card">
+      <h3>Branch Manager</h3>
+      <p>Name: Uzair Khan</p>
+      <p>Email: manager@uzairbank.com</p>
+      <p>Phone: +92 300 1112233</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Staff Details</h3>
+      <p>Customer Support: 5 Staff Members</p>
+      <p>Loan Officers: 3 Staff Members</p>
+      <p>IT Team: 4 Members</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Bank Stats</h3>
+      <p>Total Customers: 1,234</p>
+      <p>Total Accounts: 1,500</p>
+      <p>ATM Machines: 15 Active</p>
+    </div>
+  </div>
+
+  <!-- Right: User Account Details -->
+  <div class="right-panel">
+    <div class="dashboard-card">
+      <h2>Account Dashboard</h2>
+      <p id="greeting">Hello, Customer</p>
+
+      <div class="balance-section">
+        <button onclick="checkBalance()">Check Balance</button>
+      </div>
+
+      <div class="transaction-section">
+        <input id="amount" placeholder="Amount" type="number">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+      </div>
+
+      <p id="result" class="result-text"></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- Services / Clients / Help Section -->
+<section class="info-section">
+  <div class="info-card">
+    <h3>Our Services</h3>
+    <p>Uzair Bank Limited provides modern online banking, ATMs, loans, and investment opportunities. Open an account for free and enjoy easy banking anywhere.</p>
+  </div>
+  <div class="info-card">
+    <h3>Clients & Support</h3>
+    <p>We serve over 1,200 happy customers. Our support team is available 24/7 to help with any banking queries or issues.</p>
+  </div>
+  <div class="info-card">
+    <h3>Help & Assistance</h3>
+    <p>Need help? Contact us at support@uzairbank.com or call +92 300 1234567. We ensure fast response and reliable assistance for all customers.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2026 Uzair Bank Limited. All rights reserved.</p>
+</footer>
+
+<script src="atm.js"></script>
+</body>
+</html>
